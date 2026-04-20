@@ -2,7 +2,7 @@ This `README.md` provides a professional yet accessible overview of your local R
 
 ---
 
-# Natera Public Product RAG Chatbot
+# Natera Products RAG Chatbot
 
 An authentic, fully local **Retrieval-Augmented Generation (RAG)** pipeline designed to answer questions about Natera’s products and services using official documentation. 
 
